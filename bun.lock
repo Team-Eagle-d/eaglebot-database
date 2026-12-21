@@ -12,7 +12,7 @@
       "devDependencies": {
         "@eslint/js": "^10.0.1",
         "@stylistic/eslint-plugin": "^5.10.0",
-        "@suil0304/suil-lints": "https://github.com/suil0304/suil-lints/releases/download/v0.2.2/suil0304-suil-lints-0.2.2.tgz",
+        "@suil0304/suil-lints": "https://github.com/suil0304/suil-lints/releases/download/v0.4.0/suil0304-suil-lints-0.4.0.tgz",
         "@types/bun": "latest",
         "@typescript/native": "npm:typescript@^7.0.2",
         "eslint": "^10.13.0",
@@ -61,7 +61,7 @@
 
     "@stylistic/eslint-plugin": ["@stylistic/eslint-plugin@5.10.0", "", { "dependencies": { "@eslint-community/eslint-utils": "^4.9.1", "@typescript-eslint/types": "^8.56.0", "eslint-visitor-keys": "^4.2.1", "espree": "^10.4.0", "estraverse": "^5.3.0", "picomatch": "^4.0.3" }, "peerDependencies": { "eslint": "^9.0.0 || ^10.0.0" } }, "sha512-nPK52ZHvot8Ju/0A4ucSX1dcPV2/1clx0kLcH5wDmrE4naKso7TUC/voUyU1O9OTKTrR6MYip6LP0ogEMQ9jPQ=="],
 
-    "@suil0304/suil-lints": ["@suil0304/suil-lints@https://github.com/suil0304/suil-lints/releases/download/v0.2.2/suil0304-suil-lints-0.2.2.tgz", {}, "sha512-SmHv/jpxaD0tHenKqU7gDj9kuH6s4XsD41CUy+axmQjv1nafvsy6h5L82ixAhc2CNiFHBJTXp31NqizeB9pzoQ=="],
+    "@suil0304/suil-lints": ["@suil0304/suil-lints@https://github.com/suil0304/suil-lints/releases/download/v0.4.0/suil0304-suil-lints-0.4.0.tgz", {}, "sha512-TSdtQQ3rqMtnagvWrSimFnSoNzCENq3tIZvx49SJLLJ1eb9FDzIUGh2jILuQGef+1SRjJPVtRqeOIiulHMSvJw=="],
 
     "@types/bun": ["@types/bun@1.4.4", "", { "dependencies": { "bun-types": "1.4.4" } }, "sha512-9wkRDXUXK124pEnAutE6n/l18j+i9GC5IAHK8TmX/2nlySETmky0OU6yL5U8pW1AoKh++AN9auDCr647BfurjQ=="],
 
