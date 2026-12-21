@@ -8,17 +8,19 @@ export interface Database {
     readonly serverUser:ServerUserTable;
 }
 
-export interface ServerTable {
+export type BaseTable = object;
+
+export interface ServerTable extends BaseTable {
     readonly id:Generated<number>;
     readonly discordServerId:bigint;
 }
 
-export interface UserTable {
+export interface UserTable extends BaseTable {
     readonly id:Generated<number>;
     readonly discordUserId:bigint;
 }
 
-export interface ServerUserTable {
+export interface ServerUserTable extends BaseTable {
     readonly discordServerId:bigint;
     readonly discordUserId:bigint;
 
