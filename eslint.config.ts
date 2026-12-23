@@ -27,6 +27,21 @@ export default defineConfig([
         },
         plugins: {
             "@stylistic": stylistic
+        },
+        rules: {
+            "@stylistic/type-annotation-spacing": [
+                "error",
+                {
+                    before: false,
+                    after: false,
+                    overrides: {
+                        arrow: {
+                            before: true,
+                            after: true
+                        }
+                    }
+                }
+            ]
         }
     }
 ]);

@@ -7,18 +7,36 @@
   "exports": {
     ".": "./src/index.ts"
   },
+  "files": [
+    "package.json",
+    "README.md",
+    "tsconfig.json",
+    "kysely.config.ts",
+    "src"
+  ],
+  "bin": {
+    "eaglebot-database": "./bin/cli.ts"
+  },
   "scripts": {
-    "lint": "bun eslint .",
-    "format": "bun eslint . --fix",
-    "typecheck": "bun tsc --noEmit --project ./tsconfig.build.json"
+    "lint": "bun x --bun eslint .",
+    "format": "bun x --bun eslint . --fix",
+    "typecheck": "tsc --noEmit --project ./tsconfig.build.json",
+
+    "make": "bun x --bun kysely-ctl migrate:make",
+    "migrate": "bun x --bun kysely-ctl migrate:latest",
+    "rollback": "bun x --bun kysely-ctl migrate:rollback",
+    "up": "bun x --bun kysely-ctl migrate:up",
+    "down": "bun x --bun kysely-ctl migrate",
+    "list": "bun x --bun kysely-ctl migrate:list"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^5.10.0",
-    "@suil0304/suil-lints": "https://github.com/suil0304/suil-lints/releases/download/v0.2.2/suil0304-suil-lints-0.2.2.tgz",
+    "@suil0304/suil-lints": "https://github.com/suil0304/suil-lints/releases/download/v0.4.0/suil0304-suil-lints-0.4.0.tgz",
     "@types/bun": "latest",
     "@typescript/native": "npm:typescript@^7.0.2",
     "eslint": "^10.13.0",
+    "kysely-ctl": "^0.22.0",
     "typescript-eslint": "^8.72.1"
   },
   "peerDependencies": {
