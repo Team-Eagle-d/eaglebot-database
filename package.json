@@ -15,23 +15,7 @@
     "src"
   ],
   "bin": {
-    "make:inner": "bun run make --config=./kysely.config.ts",
-    "make:outer": "bun run make",
-
-    "migrate:inner": "bun run migrate --config=./kysely.config.ts",
-    "migrate:outer": "bun run migrate",
-
-    "rollback:inner": "bun run rollback --config=./kysely.config.ts",
-    "rollback:outer": "bun run rollback",
-
-    "up:inner": "bun run up --config=./kysely.config.ts",
-    "up:outer": "bun run up",
-
-    "down:inner": "bun run down --config=./kysely.config.ts",
-    "down:outer": "bun run down",
-
-    "list:inner": "bun run list --config=./kysely.config.ts",
-    "list:outer": "bun run list"
+    "eaglebot-database": "./bin/cli.ts"
   },
   "scripts": {
     "lint": "bun x --bun eslint .",
