@@ -1,7 +1,7 @@
 {
   "name": "@eaglebot/database",
-  "version": "0.1.0",
-  "module": "index.ts",
+  "version": "0.1.1",
+  "module": "./src/index.ts",
   "type": "module",
   "private": true,
   "exports": {
@@ -12,7 +12,8 @@
     "README.md",
     "tsconfig.json",
     "kysely.config.ts",
-    "src"
+    "src",
+    "bin"
   ],
   "bin": {
     "eaglebot-database": "./bin/cli.ts"
