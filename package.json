@@ -1,6 +1,6 @@
 {
   "name": "@eaglebot/database",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "module": "./src/index.ts",
   "type": "module",
   "private": true,
@@ -13,7 +13,8 @@
     "tsconfig.json",
     "kysely.config.ts",
     "src",
-    "bin"
+    "bin",
+    "migrations"
   ],
   "bin": {
     "eaglebot-database": "./bin/cli.ts"
